@@ -1,0 +1,11 @@
+**/target
+
+.DS_Store
+
+/docs
+/handoff
+/m0/app-spike/build
+/m0/app-spike/cert
+/m0/capture-spike/out
+/m0/gpui-spike/build
+/m0/gpui-spike/out

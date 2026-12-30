@@ -1,0 +1,54 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+exclude = ["m0"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+luma-core = { path = "crates/luma-core" }
+luma-capture = { path = "crates/luma-capture" }
+luma-capture-macos = { path = "crates/luma-capture-macos" }
+luma-platform = { path = "crates/luma-platform" }
+luma-platform-macos = { path = "crates/luma-platform-macos" }
+
+eframe = "0.38.1"
+winit = "0.30"
+egui = "0.38.1"
+image = { version = "0.25", default-features = false, features = ["png"] }
+png = "0.18.1"
+global-hotkey = "0.11"
+tray-icon = "0.29"
+rfd = "0.18"
+luma-ui = { path = "crates/luma-ui" }
+objc2 = "0.6"
+objc2-app-kit = "0.3.2"
+objc2-core-foundation = { version = "0.3.2", default-features = false, features = [
+    "std",
+    "CFBase",
+    "CFArray",
+    "CFDictionary",
+    "CFNumber",
+    "CFData",
+    "CFString",
+    "objc2",
+] }
+objc2-core-graphics = { version = "0.3.2", default-features = false, features = [
+    "std",
+    "CGColorSpace",
+    "CGDataProvider",
+    "CGDirectDisplay",
+    "CGImage",
+    "CGWindow",
+    "objc2",
+] }
+objc2-foundation = "0.3.2"
+objc2-screen-capture-kit = "=0.3.2"
+block2 = "0.6"
+
+[profile.release]
+lto = "thin"
