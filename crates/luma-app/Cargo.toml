@@ -1,0 +1,27 @@
+[package]
+name = "luma-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+luma-core = { workspace = true }
+image = { workspace = true }
+luma-capture = { workspace = true }
+luma-capture-macos = { workspace = true }
+luma-platform = { workspace = true }
+luma-platform-macos = { workspace = true }
+luma-ui = { workspace = true }
+eframe = { workspace = true }
+winit = { workspace = true }
+egui = { workspace = true }
+global-hotkey = { workspace = true }
+tray-icon = { workspace = true }
+rfd = { workspace = true }
+objc2 = { workspace = true }
+objc2-app-kit = { workspace = true }
+
+[[bin]]
+name = "luma"
+path = "src/main.rs"
